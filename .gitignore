@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Secrets and user data: never commit these
+.env
+.env.*
+!.env.example
+cookies.txt
+backend/uploads/
